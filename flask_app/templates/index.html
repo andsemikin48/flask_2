@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое приложение</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Добро пожаловать в мое Flask приложение. Тут использую тег < h ></h1>
+<p>Это приложение, созданное с использованием Flask.Тут использую тег < p > </p>
+<p>И все центрированно</p>
+<img src="{{ url_for('static', filename='images/img.png') }}" alt="Пример изображения">
+</body>
+</html>
